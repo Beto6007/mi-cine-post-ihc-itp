@@ -1,0 +1,149 @@
+/* --- feo-pero-no-tanto.css --- */
+/* Misión: Reprobar HCI, pero con menos dolor de cabeza. */
+
+/* 1. Fondo "ocupado" y colores de Geocities */
+body {
+    /* Un fondo texturizado que distrae, pero no se mueve. */
+    background-color: #000033; /* Azul marino oscuro */
+    background-image: url('https://www.transparenttextures.com/patterns/lined-paper.png');
+    
+    /* ¡Comic Sans se queda! Es el rey del mal diseño. */
+    font-family: "Comic Sans MS", "Comic Sans", cursive !important;
+    
+    /* Amarillo sobre azul. Un clásico que "vibra". */
+    color: #FFFF00 !important; 
+    
+    /* Un diseño "en caja" de ancho fijo. Muy de los 2000s. */
+    width: 950px;
+    margin: 10px auto;
+    border: 5px ridge #FF00FF; /* Borde 3D fucsia */
+}
+
+/* 2. Jerarquía de fuentes... cuestionable */
+h1, h2, h3 {
+    /* ¡Impact! La otra fuente prohibida. */
+    font-family: "Impact", fantasy !important;
+    
+    /* Fucsia sobre azul. */
+    color: #FF00FF !important;
+    
+    /* Sombra de texto cian. Choca perfectamente. */
+    text-shadow: 2px 2px 0px #00FFFF;
+    
+    /* ¡Quitamos el parpadeo! */
+    animation: none;
+}
+
+/* 3. Layout del Header: Rígido y Apretado */
+.main-header {
+    position: static !important; /* Adiós al header fijo. */
+    background: #000055 !important; /* Otro azul, pero no el mismo. */
+    border-bottom: 3px dotted lime;
+    padding: 5px; /* Cero espacio en blanco */
+}
+
+.main-nav ul {
+    flex-direction: row !important; /* Lo regresamos a horizontal */
+    justify-content: center;
+}
+.main-nav li {
+    margin: 0 2px; /* Apretadísimo */
+}
+.main-nav a {
+    color: yellow !important;
+    border: 1px solid yellow;
+    padding: 2px 5px;
+    background: #333;
+}
+.main-nav a.active {
+    background: #FF00FF;
+    color: black !important;
+}
+
+/* 4. Enlaces (Pobre señalización) */
+a {
+    /* Cian. Difícil de leer sobre el fondo. */
+    color: #00FFFF !important; 
+    text-decoration: underline;
+    font-weight: bold;
+}
+a:hover {
+    color: #FF0000 !important; /* Rojo brillante */
+    /* Quitamos el hover que rompía todo */
+    font-size: 1.1em;
+}
+
+/* 5. Cuadrícula rota con 'float' (clásico) */
+#movie-list {
+    display: block !important; /* Adiós al grid moderno */
+    background: rgba(0, 50, 0, 0.5); /* Verde oscuro transparente */
+    padding: 10px;
+    /* Esto evita que los floats se salgan, pero es un hack feo */
+    overflow: auto; 
+}
+
+.movie-card {
+    /* El terror de los layouts: 'float' */
+    float: left; 
+    width: 170px; /* Ancho arbitrario */
+    margin: 5px;
+    background: #222 !important;
+    border: 2px solid orange;
+    /* Quitamos todas las animaciones bonitas */
+    animation: none !important;
+    transform: none !important;
+}
+
+.movie-card:hover {
+    background: orange !important;
+    transform: none !important; /* Sin efectos */
+}
+
+/* 6. ¡El crimen de las imágenes estiradas! (Se queda) */
+.movie-poster, .author-photo, .carousel-item {
+    /* ESTA es la clave. Estira las imágenes de forma horrible. */
+    object-fit: fill !important; 
+    
+    /* Proporciones incorrectas a propósito */
+    height: 200px !important;
+    width: 150px !important; 
+    
+    /* Un borde 3D que pasó de moda en 1998 */
+    border: 3px groove fuchsia;
+}
+
+/* 7. Página de detalles (Rígida) */
+.detail-grid-container {
+    display: grid;
+    grid-template-columns: 180px 1fr; /* Columnas rígidas */
+    gap: 10px;
+}
+
+.detail-info-col {
+    font-size: 1em;
+    line-height: 1.2; /* Cero espacio entre líneas, difícil de leer */
+}
+
+/* 8. Botones y formularios estilo Windows 98 */
+.btn-primary, button, input, select, textarea {
+    background: silver !important; /* El gris de sistema */
+    color: black !important;
+    border: 2px outset #ccc !important; /* Botón 3D */
+    font-family: "Arial", sans-serif !important; /* Fuente inconsistente */
+    border-radius: 0 !important; /* Esquinas cuadradas */
+    padding: 5px !important; /* Usable, pero feo */
+}
+button:active, .btn-primary:active {
+    border-style: inset !important; /* El efecto de "hundido" */
+}
+input, select, textarea {
+    width: auto !important; /* El formulario no se adaptará */
+}
+
+/* 9. Footer */
+.main-footer {
+    text-align: center;
+    border-top: 3px dotted lime;
+    font-size: 10px; /* Texto diminuto */
+    padding: 5px;
+}
