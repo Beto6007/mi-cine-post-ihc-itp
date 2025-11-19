@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta property="og:image" content="https://m.media-amazon.com/images/M/MV5BY2FjYzQxNmQtOWZiNy00MTZjLWFjNDktMDA0Y2E5YWM0N2UwXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg" />
+
+    <title>CinePost - La Red Social</title>
+
+    <link rel="icon" type="image/png" href="/logo-cinepost.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/detalle.css">
+</head>
+
+<body>
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous"
+        src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v18.0&appId=[TU_APP_ID_DE_FACEBOOK]&autoLogAppEvents=1"
+        nonce="[VALOR_NONCE_ALEATORIO]"></script>
+
+    <header class="main-header">
+        <div class="header-content">
+            <div class="header-top">
+                <a href="/index.html" class="logo"><img src="/logo-cinepost-transparent.png" alt="logo"></a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/index.html" class="active">Inicio</a></li>
+                        <li><a href="/release-notes.html">Release Notes</a></li>
+                        <li><a href="/autores.html">Autores</a></li>
+                        <li><a href="/contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-filters">
+                <input type="search" id="search-bar" placeholder="Buscar por título...">
+                <select id="genre-filter">
+                    <option value="all">Género</option>
+                    <option value="fantasia">Fantasía</option>
+                    <option value="ficcion">Ciencia Ficción</option>
+                    <option value="tech">Tecnología</option>
+                </select>
+                <select id="author-filter">
+                    <option value="all">Autor</option>
+                    <option value="amc">Alberto Martínez Cruz</option>
+                    <option value="one">4lb One</option>
+                </select>
+                <input type="text" id="date-filter" placeholder="Fecha...">
+            </div>
+        </div>
+
+        <nav class="az-filter" id="az-filter-nav">
+            <a href="#" data-letter="all" class="active">#</a>
+        </nav>
+    </header>
+
+    <main class="movie-detail-container">
+
+        <div class="detail-grid-container">
+
+            <aside class="detail-media-col">
+
+                <img src="" alt="Cargando poster..." class="detail-poster">
+
+                <div class="star-rating" data-movie-id="">
+                    <h3>¡Califica esta película!</h3>
+                    <div class="stars" id="stars-container">
+                        <i class="fa-regular fa-star" data-value="1"></i>
+                        <i class="fa-regular fa-star" data-value="2"></i>
+                        <i class="fa-regular fa-star" data-value="3"></i>
+                        <i class="fa-regular fa-star" data-value="4"></i>
+                        <i class="fa-regular fa-star" data-value="5"></i>
+                    </div>
+                    <span id="star-avg-display" class="rating-display"></span>
+                    <span id="rating-saved-msg" class="saved-msg"></span>
+                </div>
+
+                <div class="audio-player-section">
+                    <h3>Resumen en Audio</h3>
+                    <p>Escucha la reseña completa (solo voz).</p>
+                    <iframe scrolling="no" frameborder="no" allow="autoplay"
+                        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2213143622&color=%236714ce&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
+                    <div
+                        style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
+                        <a href="https://soundcloud.com/alberto-martinez-700091428" title="Alberto Martínez"
+                            target="_blank" style="color: #cccccc; text-decoration: none;">Alberto Martínez</a> · <a
+                            href="https://soundcloud.com/alberto-martinez-700091428/la-red-social-resumen"
+                            title="La-Red-Social-resumen" target="_blank"
+                            style="color: #cccccc; text-decoration: none;">La-Red-Social-resumen</a>
+                    </div>
+                </div>
+
+                <div class="suggestions-section">
+                    <h2>También te puede gustar...</h2>
+                    <div class="suggestions-carousel" id="suggestions-container">
+                        </div>
+                </div>
+
+            </aside>
+
+            <section class="detail-info-col">
+
+                <h1>La Red Social</h1>
+                <span class="original-title">The Social Network (2010)</span>
+
+                <div class="detail-meta" id="movie-meta-container" data-id="">
+                </div>
+
+                <div class="data-sheet">
+                    <dl>
+                        <dt>Año:</dt>
+                        <dd>2010</dd>
+
+                        <dt>Género:</dt>
+                        <dd>
+                            <a href="/index.html?genre=tech" class="data-sheet-link">Tecnología</a>
+                        </dd>
+
+                        <dt>Director:</dt>
+                        <dd>David Fincher</dd>
+
+                        <dt>Distribuidora:</dt>
+                        <dd>Columbia Pictures</dd>
+
+                        <dt>Elenco:</dt>
+                        <dd>Jesse Eisenberg, Andrew Garfield, Justin Timberlake, Armie Hammer, Rooney Mara.</dd>
+
+                        <dt>Ver en:</dt>
+                        <dd class="streaming-logos-inline">
+                            <a href="https://www.primevideo.com/dp/amzn1.dv.gti.bca9f7a2-28a5-0078-5aa9-a7e7e3286e37?autoplay=0&ref_=atv_cf_strg_wb" title="Prime Video" target="_blank"><img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/9/90/Prime_Video_logo_%282024%29.svg"
+                                    alt="Prime Video"></a>
+                        </dd>
+                    </dl>
+                </div>
+
+                <div class="trailer-section">
+                    <h2>Tráiler</h2>
+                    <div class="video-container">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/lB95KLmpLR4?si=ayyIPXQAr8MDkgUV"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="summary">
+                    <h2>Resumen</h2>
+                    <p class="content-box">
+                        En una noche de otoño de 2003, Mark Zuckerberg, un genio de la programación de Harvard, comienza
+                        a trabajar en una nueva idea tras una ruptura sentimental. Lo que empieza en su dormitorio como
+                        una simple red de campus (inicialmente Facemash, luego Thefacebook) pronto se convierte en una
+                        revolución de las redes sociales. La película narra la meteórica ascensión de Facebook hasta
+                        convertirse en un fenómeno global y las amargas batallas legales que siguieron. Zuckerberg se
+                        enfrenta a demandas de su antiguo amigo y cofundador, Eduardo Saverin, y de los gemelos
+                        Winklevoss, quienes lo acusan de robarles la idea. La película explora temas de amistad,
+                        traición, ambición y el precio del éxito.
+                    </p>
+                </div>
+
+                <div class="carousel-section">
+                    <h2>Escenas Destacadas</h2>
+                    <div class="carousel">
+                        <div class="carousel-inner">
+                            <img src="https://palomaynacho.com/wp-content/uploads/2025/06/jesse-eisenberg-la-red-social.jpg"
+                                alt="Random 1" class="carousel-item">
+                            <img src="https://resizer.glanacion.com/resizer/v2/una-escena-de-red-social-la-pelicula-dirigida-por-ZUWUHO72P5AEBH354FZ6NNL6O4.jpg?auth=d7fecb92ced9f58d7e3aecb57ef64ac2eb73b32f32dd7831c2a1af71be8935e5&width=1280&height=854&quality=70&smart=true"
+                                alt="Random 2" class="carousel-item">
+                            <img src="https://cloudfront-us-east-1.images.arcpublishing.com/infobae/6LLUL2HCGNCAPEGZGA47TRZJNI.jpg"
+                                alt="Random 3" class="carousel-item">
+                        </div>
+                        <button class="carousel-control prev">&lt;</button>
+                        <button class="carousel-control next">&gt;</button>
+                    </div>
+                </div>
+
+                <div class="awards-section">
+                    <h2>Premios Destacados</h2>
+                    <ul class="icon-list content-box">
+                        <li>Ganadora de 3 Premios Oscar (Mejor Guion Adaptado, Mejor Banda Sonora Original, Mejor
+                            Montaje).</li>
+                        <li>Ganadora de 4 Globos de Oro (Mejor Película - Drama, Mejor Director, Mejor Guion).</li>
+                        <li>Ganadora del BAFTA a Mejor Director y Mejor Guion Adaptado.</li>
+                    </ul>
+                </div>
+
+                <div class="characteristics-section">
+                    <h2>3 Características Clave</h2>
+                    <ul class="icon-list check content-box">
+                        <li><strong>Guion Afilado (Aaron Sorkin):</strong> El diálogo es rápido, denso e
+                            intelectualmente brillante, convirtiendo las audiencias de deposición en un thriller
+                            apasionante.</li>
+                        <li><strong>Dirección Precisa (David Fincher):</strong> La estética fría y meticulosa de Fincher
+                            complementa perfectamente la naturaleza calculadora del protagonista y la atmósfera tensa de
+                            la historia.</li>
+                        <li><strong>Banda Sonora Innovadora:</strong> La música de Trent Reznor y Atticus Ross (ganadora
+                            del Oscar) redefinió las bandas sonoras modernas con sus texturas electrónicas.</li>
+                    </ul>
+                </div>
+
+                <div class="comments-section">
+                    <h2>Comentarios</h2>
+                    <div class="fb-comments" data-href="https://mi-cine-post.vercel.app/pages/la-red-social.html"
+                        data-width="100%" data-numposts="5">
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2025 CinePost. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61583294770056" target="_blank" title="Facebook"><i
+                    class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/cine.post.tis/" target="_blank" title="Instagram"><i
+                    class="fab fa-instagram"></i></a>
+            <a href="https://x.com/AlbertoMar86128" target="_blank" title="X (Twitter)"><i
+                    class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://github.com/Beto6007" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+
+    <script src="/js/movies.js"></script>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

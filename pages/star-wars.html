@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <meta property="og:image" content="https://m.media-amazon.com/images/I/91uddP3RA5L._AC_UF894,1000_QL80_.jpg" />
+
+    <title>CinePost - Star Wars: Episodio IV - Una Nueva Esperanza</title>
+
+    <link rel="icon" type="image/png" href="/logo-cinepost.png">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/detalle.css">
+</head>
+
+<body>
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous"
+        src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v18.0&appId=[TU_APP_ID_DE_FACEBOOK]&autoLogAppEvents=1"
+        nonce="[VALOR_NONCE_ALEATORIO]"></script>
+
+   <header class="main-header">
+        <div class="header-content">
+            <div class="header-top">
+                <a href="/index.html" class="logo"><img src="/logo-cinepost-transparent.png" alt="logo"></a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/index.html" class="active">Inicio</a></li>
+                        <li><a href="/release-notes.html">Release Notes</a></li>
+                        <li><a href="/autores.html">Autores</a></li>
+                        <li><a href="/contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-filters">
+                <input type="search" id="search-bar" placeholder="Buscar por título...">
+                <select id="genre-filter">
+                    <option value="all">Género</option>
+                    <option value="fantasia">Fantasía</option>
+                    <option value="ficcion">Ciencia Ficción</option>
+                    <option value="tech">Tecnología</option>
+                </select>
+                <select id="author-filter">
+                    <option value="all">Autor</option>
+                    <option value="amc">Alberto Martínez Cruz</option>
+                    <option value="one">4lb One</option>
+                </select>
+                <input type="text" id="date-filter" placeholder="Fecha...">
+            </div>
+        </div>
+
+        <nav class="az-filter" id="az-filter-nav">
+            <a href="#" data-letter="all" class="active">#</a>
+        </nav>
+    </header>
+
+    <main class="movie-detail-container">
+        <div class="detail-grid-container">
+            <aside class="detail-media-col">
+
+                <img src="" alt="Cargando poster..." class="detail-poster">
+
+                <div class="star-rating" data-movie-id="">
+                    <h3>¡Califica esta película!</h3>
+                    <div class="stars" id="stars-container">
+                        <i class="fa-regular fa-star" data-value="1"></i>
+                        <i class="fa-regular fa-star" data-value="2"></i>
+                        <i class="fa-regular fa-star" data-value="3"></i>
+                        <i class="fa-regular fa-star" data-value="4"></i>
+                        <i class="fa-regular fa-star" data-value="5"></i>
+                    </div>
+                    <span id="star-avg-display" class="rating-display"></span>
+                    <span id="rating-saved-msg" class="saved-msg"></span>
+                </div>
+
+                <div class="audio-player-section">
+                    <h3>Resumen en Audio</h3>
+                    <p>Escucha la reseña completa (solo voz).</p>
+                    <iframe scrolling="no" frameborder="no" allow="autoplay"
+                        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2208901736&color=%236224c9&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
+                    <div
+                        style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
+                        <a href="https://soundcloud.com/alberto-martinez-700091428" title="Alberto Martínez"
+                            target="_blank" style="color: #cccccc; text-decoration: none;">Alberto Martínez</a> · <a
+                            href="https://soundcloud.com/alberto-martinez-700091428/star-wars-14-resumen"
+                            title="Star-wars-IV-resumen" target="_blank"
+                            style="color: #cccccc; text-decoration: none;">Star-wars-IV-resumen</a></div>
+                </div>
+
+                <div class="suggestions-section">
+                    <h2>También te puede gustar...</h2>
+                    <div class="suggestions-carousel" id="suggestions-container">
+                        </div>
+                </div>
+
+            </aside>
+
+            <section class="detail-info-col">
+
+                <h1>Star Wars: Episodio IV - Una Nueva Esperanza</h1>
+                <span class="original-title">Star Wars</span>
+
+                <div class="detail-meta" id="movie-meta-container" data-id="">
+                </div>
+
+                <div class="data-sheet">
+                    <dl>
+                        <dt>Año:</dt>
+                        <dd>1977</dd>
+
+                        <dt>Género:</dt>
+                        <dd>
+                            <a href="/index.html?genre=ficcion" class="data-sheet-link">Ciencia Ficción</a>
+                        </dd>
+
+                        <dt>Director:</dt>
+                        <dd>George Lucas</dd>
+
+                        <dt>Distribuidora:</dt>
+                        <dd>20th Century Fox</dd>
+
+                        <dt>Elenco:</dt>
+                        <dd>Mark Hamill, Harrison Ford, Carrie Fisher, Alec Guinness, Peter Cushing.</dd>
+
+                        <dt>Ver en:</dt>
+                        <dd class="streaming-logos-inline">
+                            <a href="https://www.disneyplus.com/es-mx/browse/entity-9a280e53-fcc0-4e17-a02c-b1f40913eb0b"
+                                title="Disney+" target="_blank"><img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Disney%2B_logo.svg"
+                                    alt="Disney+"></a>
+                        </dd>
+
+                    </dl>
+                </div>
+
+                <div class="trailer-section">
+                    <h2>Tráiler</h2>
+                    <div class="video-container">
+                        <iframe src="https://www.youtube.com/embed/vZ734NWnAHA?si=-OT8p0u5hjY0hGua"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="summary">
+                    <h2>Resumen</h2>
+                    <p class="content-box">
+                        En una galaxia muy, muy lejana, la guerra civil galáctica ha estallado. La Alianza Rebelde lucha
+                        valientemente contra el tiránico Imperio Galáctico. Durante una batalla, la Princesa Leia Organa
+                        es capturada por el temible Darth Vader, but no sin antes enviar un mensaje de auxilio a través
+                        del droide R2-D2. El mensaje llega a Luke Skywalker, un joven granjero del desértico planeta
+                        Tatooine, quien se une al sabio ermitaño Obi-Wan Kenobi. Juntos, reclutan al arrogante
+                        contrabandista Han Solo y a su leal copiloto Wookiee, Chewbacca, para embarcarse en una
+                        peligrosa misión: rescatar a la princesa y entregar los planos secretos de la Estrella de la
+                        Muerte, el arma definitiva del Imperio, a la base rebelde.
+                    </p>
+                </div>
+
+                <div class="carousel-section">
+                    <h2>Escenas Destacadas</h2>
+                    <div class="carousel">
+                        <div class="carousel-inner">
+                            <img src="https://elcairocinepublico.gob.ar/wp-content/uploads/2018/07/IV-5-.jpeg"
+                                alt="Random 1" class="carousel-item">
+                            <img src="https://images.squarespace-cdn.com/content/v1/56e834ebd51cd466c99178e5/1611002881860-YDOTD5S7XCEEXCXJMKO5/StarWars_01.jpg"
+                                alt="Random 2" class="carousel-item">
+                            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpIMuulrwXXKBokaG10E8mqHy-IJusxdkN1AJxjb9ob1Hp_fstbPhYntdC2VYQuiLrjpWxdBRSJjT_vAD0PpOBZf1_ZfyHRQornNPYKesoKSB5orEylnkIR98NGJnFzMN0dCq0fF3Tfmw/w1200-h630-p-k-no-nu/maxresdefault+%25282%2529.jpg"
+                                alt="Random 3" class="carousel-item">
+                        </div>
+                        <button class="carousel-control prev">&lt;</button>
+                        <button class="carousel-control next">&gt;</button>
+                    </div>
+                </div>
+
+                <div class="awards-section">
+                    <h2>Premios Destacados</h2>
+                    <ul class="icon-list content-box">
+                        <li>Ganadora de 6 Premios Oscar (Efectos Visuales, Banda Sonora, Edición, y más).</li>
+                        <li>Premio Oscar Especial por logros en efectos de sonido (Ben Burtt).</li>
+                        <li>Ganadora del Globo de Oro a la Mejor Banda Sonora (John Williams).</li>
+                    </ul>
+                </div>
+
+                <div class="characteristics-section">
+                    <h2>3 Características Clave</h2>
+                    <ul class="icon-list check content-box">
+                        <li><strong>Revolución de Efectos Visuales:</strong> Definió el estándar moderno para los
+                            efectos especiales, creando un universo visualmente creíble y espectacular con innovadoras
+                            maquetas y combates espaciales.</li>
+                        <li><strong>Mitología (La Fuerza):</strong> Introdujo el concepto de "La Fuerza", los Jedi y los
+                            Sith, creando una mitología moderna y profunda que trasciende la pantalla.</li>
+                        <li><strong>El Viaje del Héroe:</strong> Utiliza la estructura narrativa clásica del "viaje del
+                            héroe" (Luke Skywalker) de una manera que resonó con audiencias globales, combinando
+                            arquetipos de fantasía con la estética de la ciencia ficción.</li>
+                    </ul>
+                </div>
+
+                <div class="comments-section">
+                    <h2>Comentarios</h2>
+                    <div class="fb-comments" data-href="https://mi-cine-post.vercel.app/pages/star-wars.html"
+                        data-width="100%" data-numposts="5">
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2025 CinePost. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61583294770056" target="_blank" title="Facebook"><i
+                    class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/cine.post.tis/" target="_blank" title="Instagram"><i
+                    class="fab fa-instagram"></i></a>
+            <a href="https://x.com/AlbertoMar86128" target="_blank" title="X (Twitter)"><i
+                    class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://github.com/Beto6007" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    
+    <script src="/js/movies.js"></script>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

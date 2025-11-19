@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CinePost - Furia de Titanes (1981)</title>
+
+    <meta property="og:image" content="https://i.pinimg.com/736x/b8/61/59/b861593b15e6143c6763ae673a6513e0.jpg" />
+
+    <link rel="icon" type="image/png" href="/logo-cinepost.png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/detalle.css">
+</head>
+
+<body>
+    <div id="fb-root"></div>
+    <script async defer crossorigin="anonymous"
+        src="https://connect.facebook.net/es_LA/sdk.js#xfbml=1&version=v18.0&appId=[TU_APP_ID_DE_FACEBOOK]&autoLogAppEvents=1"
+        nonce="[VALOR_NONCE_ALEATORIO]"></script>
+
+   <header class="main-header">
+        <div class="header-content">
+            <div class="header-top">
+                <a href="/index.html" class="logo"><img src="/logo-cinepost-transparent.png" alt="logo"></a>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="/index.html" class="active">Inicio</a></li>
+                        <li><a href="/release-notes.html">Release Notes</a></li>
+                        <li><a href="/autores.html">Autores</a></li>
+                        <li><a href="/contacto.html">Contacto</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div class="header-filters">
+                <input type="search" id="search-bar" placeholder="Buscar por título...">
+                <select id="genre-filter">
+                    <option value="all">Género</option>
+                    <option value="fantasia">Fantasía</option>
+                    <option value="ficcion">Ciencia Ficción</option>
+                    <option value="tech">Tecnología</option>
+                </select>
+                <select id="author-filter">
+                    <option value="all">Autor</option>
+                    <option value="amc">Alberto Martínez Cruz</option>
+                    <option value="one">4lb One</option>
+                </select>
+                <input type="text" id="date-filter" placeholder="Fecha...">
+            </div>
+        </div>
+
+        <nav class="az-filter" id="az-filter-nav">
+            <a href="#" data-letter="all" class="active">#</a>
+        </nav>
+    </header>
+
+
+    <main class="movie-detail-container">
+
+        <div class="detail-grid-container">
+
+            <aside class="detail-media-col">
+
+                <img src="" alt="Cargando poster..." class="detail-poster">
+
+                <div class="star-rating" data-movie-id="">
+                    <h3>¡Califica esta película!</h3>
+                    <div class="stars" id="stars-container">
+                        <i class="fa-regular fa-star" data-value="1"></i>
+                        <i class="fa-regular fa-star" data-value="2"></i>
+                        <i class="fa-regular fa-star" data-value="3"></i>
+                        <i class="fa-regular fa-star" data-value="4"></i>
+                        <i class="fa-regular fa-star" data-value="5"></i>
+                    </div>
+                    <span id="star-avg-display" class="rating-display"></span>
+                    <span id="rating-saved-msg" class="saved-msg"></span>
+                </div>
+
+                <div class="audio-player-section">
+                    <h3>Resumen en Audio</h3>
+                    <p>Escucha la reseña completa (solo voz).</p>
+                    <iframe scrolling="no" frameborder="no" allow="autoplay"
+                        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2212258481&color=%236224c9&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
+                    <div
+                        style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;">
+                        <a href="https://soundcloud.com/alberto-martinez-700091428" title="Alberto Martínez"
+                            target="_blank" style="color: #cccccc; text-decoration: none;">Alberto Martínez</a> · <a
+                            href="https://soundcloud.com/alberto-martinez-700091428/furia-de-titanes-resumen"
+                            title="Furia-de-Titanes-resumen" target="_blank"
+                            style="color: #cccccc; text-decoration: none;">Furia-de-Titanes-resumen</a></div>
+                </div>
+
+                <div class="suggestions-section">
+                    <h2>También te puede gustar...</h2>
+                    <div class="suggestions-carousel" id="suggestions-container">
+                        </div>
+                </div>
+
+            </aside>
+
+            <section class="detail-info-col">
+
+                <h1>Furia de Titanes</h1>
+                <span class="original-title">Clash of the Titans (1981)</span>
+
+                <div class="detail-meta" id="movie-meta-container" data-id="">
+                </div>
+
+                <div class="data-sheet">
+                    <dl>
+                        <dt>Año:</dt>
+                        <dd>1981</dd>
+
+                        <dt>Género:</dt>
+                        <dd>
+                            <a href="/index.html?genre=fantasia" class="data-sheet-link">Fantasía</a>
+                        </dd>
+
+                        <dt>Director:</dt>
+                        <dd>Desmond Davis</dd>
+
+                        <dt>Distribuidora:</dt>
+                        <dd>United Artists</dd>
+
+                        <dt>Elenco:</dt>
+                        <dd>Harry Hamlin, Laurence Olivier, Judi Bowker, Maggie Smith, Burgess Meredith.</dd>
+
+                        <dt>Ver en:</dt>
+                        <dd class="streaming-logos-inline">
+                            <a href="https://www.primevideo.com/dp/amzn1.dv.gti.eca9f763-e568-4fa7-2d8c-14669a7e06e6?autoplay=0&ref_=atv_cf_strg_wb"
+                                title="Amazon Prime Video" target="_blank"><img
+                                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Amazon_Prime_Video_logo.svg/1280px-Amazon_Prime_Video_logo.svg.png"
+                                    alt="Amazon Prime Video"></a>
+                        </dd>
+                    </dl>
+                </div>
+
+                <div class="trailer-section">
+                    <h2>Tráiler</h2>
+                    <div class="video-container">
+                        <iframe width="560" height="315"
+                            src="https://www.youtube.com/embed/ojw1sau98Jg?si=yVN19lmCE0xoGGmM"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+                <div class="summary">
+                    <h2>Resumen</h2>
+                    <p class="content-box">
+                        Perseo, hijo mortal del dios Zeus, debe embarcarse en una peligrosa búsqueda para salvar a su
+                        amada, la Princesa Andrómeda, de ser sacrificada al monstruoso Kraken, una bestia marina colosal
+                        liberada por orden de la vengativa diosa Tetis. Para derrotar al invencible Kraken, Perseo debe
+                        enfrentar desafíos imposibles: capturar al caballo alado Pegaso, buscar respuestas con las
+                        Brujas de Estigia y, lo más peligroso de todo, adentrarse en la guarida de la gorgona Medusa. Su
+                        objetivo es obtener la cabeza de Medusa, cuya mirada convierte a cualquier criatura viviente en
+                        piedra, y usarla como el arma definitiva para detener la destrucción de la ciudad de Joppe.
+                    </p>
+                </div>
+
+                <div class="carousel-section">
+                    <h2>Escenas Destacadas</h2>
+                    <div class="carousel">
+                        <div class="carousel-inner">
+                            <img src="https://www.lavanguardia.com/peliculas-series/images/all/movie/backdrops/1981/6/movie-10323/w1280/ahJACDrsH6Tkqc7rFHAk62x2Ee6.jpg"
+                                alt="Escena 1" class="carousel-item">
+                            <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjC-mocKvPgU4ZScb8uzadiHHIN8zRRh0YfvQSX4d3X44vEIwgEsSJ-ZP2UKa7ZuRSLhgoYJOe20gTLm6-UrpzG5gQqrAS19FfnqaPZv7LGhKJH5R_AfWNnGuzECFKQqSZR7MIRMlGLWx0g/s1600/pegasus-furia-de-titanes.jpg"
+                                alt="Escena 2" class="carousel-item">
+                            <img src="https://m.media-amazon.com/images/M/MV5BN2ZmYTdlMTItMWI0YS00YzEyLTg5ZjItZWM3M2M3MjNhMDA0XkEyXkFqcGc@._V1_.jpg"
+                                alt="Escena 3" class="carousel-item">
+                        </div>
+                        <button class="carousel-control prev">&lt;</button>
+                        <button class="carousel-control next">&gt;</button>
+                    </div>
+                </div>
+
+                <div class="awards-section">
+                    <h2>Premios Destacados</h2>
+                    <ul class="icon-list content-box">
+                        <li>Ganadora del Premio Saturn a la Mejor Película de Fantasía.</li>
+                        <li>Ganadora del Premio Young Artist a la Mejor Película Familiar.</li>
+                        <li>Nominada al Premio Saturn a la Mejor Música y Mejores Efectos Especiales.</li>
+                    </ul>
+                </div>
+
+                <div class="characteristics-section">
+                    <h2>3 Características Clave</h2>
+                    <ul class="icon-list check content-box">
+                        <li><strong>El Legado de Ray Harryhausen:</strong> Fue la última película en la que trabajó el
+                            maestro de los efectos especiales Ray Harryhausen. Sus criaturas animadas en
+                            <em>stop-motion</em> (Medusa, el Kraken) son hitos del cine.</li>
+                        <li><strong>Mitología Épica:</strong> Captura la grandeza teatral de los mitos griegos,
+                            mostrando a los dioses del Olimpo (liderados por Laurence Olivier) manipulando el destino de
+                            los humanos como piezas de ajedrez.</li>
+                        <li><strong>La Escena de Medusa:</strong> El enfrentamiento contra Medusa es considerada una de
+                            las escenas de mayor tensión y mejor logradas en el cine de aventuras, combinando
+                            iluminación y animación de forma magistral.</li>
+                    </ul>
+                </div>
+
+                <div class="comments-section">
+                    <h2>Comentarios</h2>
+                    <div class="fb-comments" data-href="https://mi-cine-post.vercel.app/pages/furia-titanes.html"
+                        data-width="100%" data-numposts="5">
+                    </div>
+                </div>
+
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>© 2025 CinePost. Todos los derechos reservados.</p>
+        <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61583294770056" target="_blank" title="Facebook"><i
+                    class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/cine.post.tis/" target="_blank" title="Instagram"><i
+                    class="fab fa-instagram"></i></a>
+            <a href="https://x.com/AlbertoMar86128" target="_blank" title="X (Twitter)"><i
+                    class="fa-brands fa-x-twitter"></i></a>
+            <a href="https://github.com/Beto6007" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+    </footer>
+    
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    
+    <script src="/js/movies.js"></script>
+    
+    <script src="/js/script.js"></script>
+</body>
+
+</html>
